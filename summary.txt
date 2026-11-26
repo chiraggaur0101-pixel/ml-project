@@ -1,0 +1,14 @@
+CAMPUS CANTEEN SALES - SUMMARY
+========================================
+Period            : 2025-07-01 to 2025-12-27
+Total orders      : 12,757
+Total revenue     : Rs 673,720
+Avg order value   : Rs 52.81
+Avg daily revenue : Rs 4,347
+Best day          : 2025-12-24 (Rs 6,640)
+Peak hour         : 13:00
+Best weekday      : Friday
+Top item (revenue): Veg Thali
+Top item (units)  : Masala Chai (2,491 sold)
+Top category      : Meals (53% of revenue)
+Top payment mode  : UPI (60%)
